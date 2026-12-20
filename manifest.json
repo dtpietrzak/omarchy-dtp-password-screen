@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.dtpietrzak.password-screen",
+  "name": "DTP password screen",
+  "version": "1.0.0",
+  "author": "dtpietrzak",
+  "license": "MIT",
+  "description": "A nicer lock screen: big clock and date, a frosted password field with a focus glow, animated dots, a Caps Lock warning, and keyboard layout and battery along the bottom. Omarchy's own lock service does the unlocking.",
+  "omarchy": {
+    "clonedFrom": "omarchy.lock"
+  },
+  "kinds": ["service"],
+  "keepLoaded": true,
+  "entryPoints": { "service": "Service.qml" },
+  "homepage": "https://github.com/dtpietrzak/omarchy-dtp-password-screen"
+}
