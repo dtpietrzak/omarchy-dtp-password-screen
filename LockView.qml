@@ -37,7 +37,7 @@ Item {
   readonly property string placeholderText: Commons.I18n.t("lock.enterPassword")
   readonly property int fieldHeight: Math.round(Style.font.heading * 3.4)
   readonly property int fieldWidth: Math.round(fieldHeight * 6.6)
-  readonly property int fieldRadius: Style.cornerRadius > 0 ? Math.round(fieldHeight / 2) : 0
+  readonly property int fieldRadius: Style.cornerRadius
   readonly property int fieldFontSize: Math.round(Style.font.heading * 1.05)
   readonly property int dotFullSize: Math.round(Style.font.heading * 0.72)
   readonly property real dotGapRatio: 0.7
@@ -303,14 +303,15 @@ Item {
       }
     }
 
-    // The focus glow, under the field.
+    // A soft red glow under the field on a wrong password. Focus shows in the
+    // border alone.
     RectangularShadow {
       anchors.fill: inputField
       radius: inputField.radius
       blur: Math.round(root.fieldHeight * 0.35)
       spread: 0
       color: root.glowColor
-      opacity: root.errorState ? 0.4 : (root.fieldFocused ? 0.2 : 0)
+      opacity: root.errorState ? 0.22 : 0
       transform: Translate { x: shakeTransform.x }
       Behavior on opacity { NumberAnimation { duration: Style.duration(180); easing.type: Easing.OutCubic } }
       Behavior on color { ColorAnimation { duration: Style.duration(180) } }
@@ -502,7 +503,7 @@ Item {
         anchors.horizontalCenter: parent.horizontalCenter
         width: capsRow.implicitWidth + 24
         height: capsRow.implicitHeight + 10
-        radius: Style.cornerRadius > 0 ? height / 2 : 0
+        radius: Style.cornerRadius
         color: Util.alpha(Commons.Color.warning, 0.16)
         border.width: 1
         border.color: Util.alpha(Commons.Color.warning, 0.45)

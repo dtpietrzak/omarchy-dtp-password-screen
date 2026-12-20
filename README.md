@@ -5,13 +5,13 @@ A nicer Omarchy lock screen.
 ![The lock screen with the clock, the date and the password field](screenshot.png)
 
 - A big clock and the date above the field, in your language's format.
-- A frosted, see-through password field with a soft glow in the theme's accent color while it has focus. The glow turns red on a wrong password, during the usual shake.
+- A frosted, see-through password field with the same corner rounding as your windows. Its border takes the accent color while it has focus, and a faint red glow shows on a wrong password, during the usual shake.
 - Dots that pop in as you type and shrink away when you delete. They shrink to fit once a long password outgrows the field.
 - A **Caps Lock is on** warning under the field.
 - The battery along the bottom, on a laptop.
 - A softer blur with a dark vignette, so the wallpaper still looks like your wallpaper.
 
-Colors come from the theme's lock colors, and the field turns square when the theme's corners are sharp.
+Colors come from the theme's lock colors, and the field and badge take the same corner rounding as your windows.
 
 ## How it works
 
