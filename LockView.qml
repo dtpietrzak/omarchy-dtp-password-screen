@@ -307,10 +307,10 @@ Item {
     RectangularShadow {
       anchors.fill: inputField
       radius: inputField.radius
-      blur: Math.round(root.fieldHeight * 0.55)
+      blur: Math.round(root.fieldHeight * 0.35)
       spread: 0
       color: root.glowColor
-      opacity: root.errorState ? 0.75 : (root.fieldFocused ? 0.6 : 0)
+      opacity: root.errorState ? 0.4 : (root.fieldFocused ? 0.2 : 0)
       transform: Translate { x: shakeTransform.x }
       Behavior on opacity { NumberAnimation { duration: Style.duration(180); easing.type: Easing.OutCubic } }
       Behavior on color { ColorAnimation { duration: Style.duration(180) } }

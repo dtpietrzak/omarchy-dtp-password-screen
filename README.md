@@ -2,7 +2,7 @@
 
 A nicer Omarchy lock screen.
 
-![The lock screen with the clock, the password field and the Caps Lock warning](screenshot.png)
+![The lock screen with the clock, the date and the password field](screenshot.png)
 
 - A big clock and the date above the field, in your language's format.
 - A frosted, see-through password field with a soft glow in the theme's accent color while it has focus. The glow turns red on a wrong password, during the usual shake.
